@@ -1,0 +1,18 @@
+pyautogui>=0.9.54
+mss>=9.0
+Pillow>=10.0
+pyperclip>=1.8
+sounddevice>=0.4.6
+numpy>=1.26
+faster-whisper>=1.0
+onnxruntime>=1.17
+requests>=2.31
+chess>=1.10
+pywinauto>=0.6.8; sys_platform == "win32"
+keyboard>=0.13.5; sys_platform == "win32"
+comtypes>=1.4; sys_platform == "win32"
+python-xlib>=0.33; sys_platform == "linux"
+pyobjc-core>=10; sys_platform == "darwin"
+pyobjc-framework-Cocoa>=10; sys_platform == "darwin"
+pyobjc-framework-Quartz>=10; sys_platform == "darwin"
+pyobjc-framework-ApplicationServices>=10; sys_platform == "darwin"
